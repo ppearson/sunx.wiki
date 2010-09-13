@@ -6,6 +6,6 @@ New locations can be added via the Preferences window on the SunX menu.
 
 Latest version: 1.21.
 
-[[change-log]]
+[[Change log]]
 
 !http://cloud.github.com/downloads/ppearson/sunx/sunx.png!
