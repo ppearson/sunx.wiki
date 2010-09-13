@@ -1,7 +1,7 @@
 <h3>Version 1.21</h3>
-* Add an Edit menu, so that Copy and Paste work
+* Add an Edit menu, so that Copy and Paste work.
 
 <h3>Version 1.2</h3>
-* Added extra default locations
-* Updated the co-ordinates of some existing locations
-* Time mode and graph display period are now remembered between sessions
+* Added extra default locations.
+* Updated the co-ordinates of some existing locations.
+* Time mode and graph display period are now remembered between sessions.
