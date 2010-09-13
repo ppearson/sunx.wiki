@@ -1,1 +1,3 @@
-Welcome to the sunx wiki!
+SunX is a sunrise and sunset calculator for OS X, coded in Objective-C.
+
+It allows you to calculate the sunrise and sunset for a particular location or plot the values over a time frame on a graph.
