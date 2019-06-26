@@ -4,7 +4,7 @@ It allows you to calculate the sunrise and sunset for a particular location and 
 
 New locations can be added via the Preferences window on the SunX menu.
 
-Latest version: 2.0.
+Latest version: 2.01.
 
 [[Change log]]
 
